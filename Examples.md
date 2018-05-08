@@ -2,7 +2,7 @@
 
 doing the primality test : 
 
-    'p;        (prime : 197 input via stdinput)        ---> true
+    'p'        (prime : 197 input via stdinput)        ---> true
     'p197'     (prime : 197 input given in prog)       ---> true
 
 ---
